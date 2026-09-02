@@ -22,3 +22,8 @@ Synthetic Accessibility	Synthetic Accessibility Score, Molecular Complexity
     Batch Processing: Analyze multiple files and compounds simultaneously
 
     Error Recovery: Graceful handling of problematic molecular structures
+
+
+For any issues or suggestions, please reach out to:
+
+Author: Dr Mukesh nitin Email: digianalix@gmail.com
