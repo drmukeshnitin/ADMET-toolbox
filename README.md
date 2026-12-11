@@ -23,6 +23,7 @@ Synthetic Accessibility	Synthetic Accessibility Score, Molecular Complexity
 
     Error Recovery: Graceful handling of problematic molecular structures
 
+For Code sent request as it is also prepared for publication
 
 For any issues or suggestions, please reach out to:
 
